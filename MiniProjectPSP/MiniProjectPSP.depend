@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1796100926 source:c:\users\yokesh\documents\programming\c\miniprojectpsp\main.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<sys/stat.h>
+	<ctype.h>
+	"functions.h"
+
+1796100500 source:c:\users\yokesh\documents\programming\c\miniprojectpsp\functions.c
+	<stdio.h>
+	<stdlib.h>
+	<sys/stat.h>
+
+1796100996 c:\users\yokesh\documents\programming\c\miniprojectpsp\functions.h
+
